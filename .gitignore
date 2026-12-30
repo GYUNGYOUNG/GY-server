@@ -1,0 +1,16 @@
+# 비밀 값
+.env
+.streamlit/secrets.toml
+
+# 자기소개서 원문이 저장되는 로컬 DB
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
